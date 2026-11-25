@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fusion 360 외피 Form"
+  short_description: "등록 외피를 편집 가능한 Form으로 만들고 F3D 재열기 결과를 검증합니다"
+  default_prompt: "$fusion-exterior-form 스킬로 외피를 Form으로 만들고 재열기 결과를 보여줘."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "항공기 외피 재구성"
+  short_description: "도면 기반 외피 분할과 조립 형상을 검증하고 기존 사례를 재현합니다"
+  default_prompt: "$aircraft-exterior-reconstruction 스킬로 외피 재현 결과를 검증해 줘."
