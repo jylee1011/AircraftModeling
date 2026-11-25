@@ -1,0 +1,4 @@
+interface:
+  display_name: "RC 항공기 외피 솔리드"
+  short_description: "RC 제작 부품과 접합을 분류하고 Fusion 솔리드와 조립을 검증합니다"
+  default_prompt: "$rc-airframe-solids 스킬로 외피의 제작 분할을 정하고 접합 및 솔리드를 검증해 줘."
